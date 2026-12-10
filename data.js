@@ -1,0 +1,66 @@
+window.wordData = [
+  {
+    "word": "play",
+    "conjugation": "\n過去形:played\n三単現のs:plays\n現在分詞:playing\n過去分詞:played",
+    "pronunciation": "pleɪ",
+    "PoS": "動詞",
+    "Japanese": "\n・遊ぶ\n・する、行う\n・演奏する、弾く、奏でる\n・演じる\n・再生する",
+    "eg": "\nI play soccer.\nI played the piano."
+  },
+  {
+    "word": "eat",
+    "conjugation": "\n過去形:ate\n三単現のs:eats\n現在分詞:eating\n過去分詞:eaten",
+    "pronunciation": "iːt",
+    "PoS": "動詞",
+    "Japanese": "\n・食べる\n・食事をする",
+    "eg": "\nI eat apples.\nDo you eat steak?"
+  },
+  {
+    "word": "like",
+    "conjugation": "\n過去形:liked\n三単現のs:likes\n現在分詞:liking\n過去分詞:liked",
+    "pronunciation": "laɪk",
+    "PoS": "動詞",
+    "Japanese": "\n・好き\n・好む",
+    "eg": "\nHe likes cooking.\nI don't like doing my homework."
+  },
+  {
+    "word": "watch",
+    "conjugation": "\n過去形:watched\n三単現のs:watches\n現在分詞:watching\n過去分詞:watched",
+    "pronunciation": "wɑːtʃ",
+    "PoS": "動詞",
+    "Japanese": "\n・見る、観る\n・見守る、気をつける",
+    "eg": "\nI watched a movie on TV.\nWhat did you watch last night?"
+  },
+  {
+    "word": "run",
+    "conjugation": "\n過去形:ran\n三単現のs:runs\n現在分詞:running\n過去分詞:run",
+    "pronunciation": "rʌn",
+    "PoS": "動詞",
+    "Japanese": "\n・走る\n・経営する、運営する\n・(機械などが)動く、作動する\n・(液体などが)流れる、出る\n・(選挙などに)立候補する、出馬する",
+    "eg": "\nWhere do you run?\nYou ran last night."
+  },
+  {
+    "word": "read",
+    "conjugation": "\n過去形:read\n三単現のs:reads\n現在分詞:reading\n過去分詞:read",
+    "pronunciation": "riːd",
+    "PoS": "動詞",
+    "Japanese": "\n・読む、読書する\n・読み取る、理解する、見抜く\n・(看板、手紙などに)と書いてある\n・(液体などが)流れる、出る\n・(選挙などに)立候補する、出馬する",
+    "eg": "\nWhere do you run?\nYou ran last night."
+  },
+  {
+    "word": "study",
+    "PoS": "動詞",
+    "pronunciation": "ˈstʌdi",
+    "conjugation": "\n過去形:studied\n三単現のs:studies\n現在分詞:studying\n過去分詞:studied",
+    "Japanese": "\n・勉強する、学ぶ\n・研究する、詳しく調べる\n・じっくり見る、観察する、検討する",
+    "eg": "\nWe study English.\nDid you study math yesterday?"
+  },
+  {
+    "word": "apple",
+    "PoS": "名詞",
+    "pronunciation": "æp.əl",
+    "conjugation": "\n複数形:apples",
+    "Japanese": "\n・りんご",
+    "eg": "\nWe eat some apples.\nI ate fish last night."
+  }
+];
