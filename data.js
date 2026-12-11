@@ -86,5 +86,13 @@ window.wordData = [
     "conjugation": "\n過去形:got\n三単現のs:gets\n現在分詞:getting\n過去分詞:got",
     "Japanese": "\n・得る、入手する\n・(病気などに)かかる、患う\n・(人を)迎えに行く、連れてくる\n・(人を)理解する、納得する\n・(人を)説得する、納得させる",
     "eg": "\nI get a letter from my friend.\nShe got a gift."
+  },
+  {
+    "word": "speak",
+    "PoS": "動詞",
+    "pronunciation": "spiːk",
+    "conjugation": "\n過去形:spoke\n三単現のs:speaks\n現在分詞:speaking\n過去分詞:spoken",
+    "Japanese": "\n・話す、語る\n・説明する、述べる\n・(言葉を使って)伝える",
+    "eg": "\nI speak English.\nHe spoke to me yesterday."
   }
 ];
