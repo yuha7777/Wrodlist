@@ -11,7 +11,7 @@
   const doneSettingsButton = document.querySelector('#doneSettings');
   const darkModeToggle = document.querySelector('#darkModeToggle');
 
-  const CUSTOM_WORDS_KEY = 'wordbook-custom-words-v1';
+  const CUSTOM_WORDS_KEY = 'wordbook-custom-words';
   const SEARCH_HINT = '英単語・意味・活用形で検索（例：played / plays / 過去形）';
 
   let customWords = [];
