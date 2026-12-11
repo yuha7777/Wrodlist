@@ -62,5 +62,13 @@ window.wordData = [
     "conjugation": "\n複数形:apples",
     "Japanese": "\n・りんご",
     "eg": "\nWe eat some apples.\nI ate fish last night."
+  },
+  {
+    "word": "book",
+    "PoS": "名詞",
+    "pronunciation": "bʊk",
+    "conjugation": "\n複数形:books",
+    "Japanese": "\n・本\n・帳簿、会計簿\n・綴じ込み、束、綴り\n・脚本、台本",
+    "eg": "\nI'm reading a book now.\nHow many books do you have?"
   }
 ];
