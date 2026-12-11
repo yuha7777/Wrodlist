@@ -163,7 +163,7 @@
             <option value="">品詞を選択</option>
             <option>動詞</option><option>名詞</option><option>形容詞</option>
             <option>副詞</option><option>代名詞</option><option>前置詞</option>
-            <option>接続詞</option><option>感動詞</option><option>その他</option>
+            <option>接続詞</option><option>感動詞</option><option>助動詞</option><option>冠詞</option>
           </select>
         </label>
         <div id="conjugationEditor" class="form-section" hidden>
@@ -326,7 +326,7 @@
       const posClassMap = {
         '動詞': 'pos-verb', '名詞': 'pos-noun', '形容詞': 'pos-adjective',
         '副詞': 'pos-adverb', '代名詞': 'pos-pronoun', '前置詞': 'pos-preposition',
-        '接続詞': 'pos-conjunction', '感動詞': 'pos-interjection', 'その他': 'pos-other'
+        '接続詞': 'pos-conjunction', '感動詞': 'pos-interjection', '助動詞': 'pos-auxiliaryverb', '冠詞': 'article'
       };
       card.className = `list ${posClassMap[item.PoS] || 'pos-other'}`;
       card.dataset.pos = item.PoS || 'その他';
