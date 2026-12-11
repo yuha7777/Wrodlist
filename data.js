@@ -20,7 +20,7 @@ window.wordData = [
     "conjugation": "\n過去形:liked\n三単現のs:likes\n現在分詞:liking\n過去分詞:liked",
     "pronunciation": "laɪk",
     "PoS": "動詞",
-    "Japanese": "\n・好き\n・好む",
+    "Japanese": "\n・好む\n・好きである",
     "eg": "\nHe likes cooking.\nI don't like doing my homework."
   },
   {
@@ -37,15 +37,15 @@ window.wordData = [
     "pronunciation": "rʌn",
     "PoS": "動詞",
     "Japanese": "\n・走る\n・経営する、運営する\n・(機械などが)動く、作動する\n・(液体などが)流れる、出る\n・(選挙などに)立候補する、出馬する",
-    "eg": "\nWhere do you run?\nYou ran last night."
+    "eg": "\nHe runs in the park.\nYou ran last night."
   },
   {
     "word": "read",
     "conjugation": "\n過去形:read\n三単現のs:reads\n現在分詞:reading\n過去分詞:read",
     "pronunciation": "riːd",
     "PoS": "動詞",
-    "Japanese": "\n・読む、読書する\n・読み取る、理解する、見抜く\n・(看板、手紙などに)と書いてある\n・(液体などが)流れる、出る\n・(選挙などに)立候補する、出馬する",
-    "eg": "\nWhere do you run?\nYou ran last night."
+    "Japanese": "\n・読む、読書する\n・読み取る、理解する、見抜く\n・(看板、手紙などに)と書いてある,
+    "eg": "\nI read it.\nDid you read last night?."
   },
   {
     "word": "study",
@@ -60,7 +60,7 @@ window.wordData = [
     "PoS": "動詞",
     "pronunciation": "ɡoʊ",
     "conjugation": "\n過去形:went\n三単現のs:goes\n現在分詞:going\n過去分詞:gone",
-    "Japanese": "\n・行く、来る\n・進む、進行する\n・(時間などが)経つ",
+    "Japanese": "\n・行く\n・進む、進行する\n・(時間などが)経つ",
     "eg": "\nI go to school every day.\nHe's going to the store."
   },
   {
@@ -76,14 +76,14 @@ window.wordData = [
     "PoS": "動詞",
     "pronunciation": "teɪk",
     "conjugation": "\n過去形:took\n三単現のs:takes\n現在分詞:taking\n過去分詞:taken",
-    "Japanese": "\n・取る、持つ\n・飲む、食う\n・(時間などを)使う\n・(乗り物などに)乗る、利用する\n・(写真などを)撮る",
+    "Japanese": "\n・取る、持つ\n・(薬などを)飲む、食べる\n・(時間などを)使う\n・(乗り物などに)乗る、利用する\n・(写真などを)撮る",
     "eg": "\nI take a picture of animals.\nI took a taxi to the station."
   },
   {
     "word": "get",
     "PoS": "動詞",
     "pronunciation": "ɡet",
-    "conjugation": "\n過去形:got\n三単現のs:gets\n現在分詞:getting\n過去分詞:got",
+    "conjugation": "\n過去形:got\n三単現のs:gets\n現在分詞:getting\n過去分詞:gotten/got",
     "Japanese": "\n・得る、入手する\n・(病気などに)かかる、患う\n・(人を)迎えに行く、連れてくる\n・(人を)理解する、納得する\n・(人を)説得する、納得させる",
     "eg": "\nI get a letter from my friend.\nShe got a gift."
   },
