@@ -64,6 +64,30 @@ window.wordData = [
     "eg": "\nI go to school every day.\nHe's going to the store."
   },
   {
+    "word": "have",
+    "PoS": "動詞",
+    "pronunciation": "hæv",
+    "conjugation": "\n過去形:had\n三単現のs:has\n現在分詞:having\n過去分詞:had",
+    "Japanese": "\n・持つ、所有する\n・経験する、感じる\n・食べる、飲む\n・(病気などに)かかる、患う\n・(人を)雇う、雇用する",
+    "eg": "\nI have a dog.\nDoes she have a car?"
+  },
+  {
+    "word": "take",
+    "PoS": "動詞",
+    "pronunciation": "teɪk",
+    "conjugation": "\n過去形:took\n三単現のs:takes\n現在分詞:taking\n過去分詞:taken",
+    "Japanese": "\n・取る、持つ\n・飲む、食う\n・(時間などを)使う\n・(乗り物などに)乗る、利用する\n・(写真などを)撮る",
+    "eg": "\nI take a picture of animals.\nI took a taxi to the station."
+  },
+  {
+    "word": "get",
+    "PoS": "動詞",
+    "pronunciation": "ɡet",
+    "conjugation": "\n過去形:got\n三単現のs:gets\n現在分詞:getting\n過去分詞:got",
+    "Japanese": "\n・得る、入手する\n・(病気などに)かかる、患う\n・(人を)迎えに行く、連れてくる\n・(人を)理解する、納得する\n・(人を)説得する、納得させる",
+    "eg": "\nI get a letter from my friend.\nShe got a gift."
+  },
+  {
     "word": "apple",
     "PoS": "名詞",
     "pronunciation": "æp.əl",
