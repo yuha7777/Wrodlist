@@ -28,7 +28,7 @@ window.wordData = [
     "conjugation": "\n過去形:watched\n三単現のs:watches\n現在分詞:watching\n過去分詞:watched",
     "pronunciation": "wɑːtʃ",
     "PoS": "動詞",
-    "Japanese": "\n・見る、観る\n・見守る、気をつける",
+    "Japanese": "\n・見る、観る\n・注意してみる、見守る",
     "eg": "\nI watched a movie on TV.\nWhat did you watch last night?"
   },
   {
@@ -44,8 +44,8 @@ window.wordData = [
     "conjugation": "\n過去形:read\n三単現のs:reads\n現在分詞:reading\n過去分詞:read",
     "pronunciation": "riːd",
     "PoS": "動詞",
-    "Japanese": "\n・読む、読書する\n・読み取る、理解する、見抜く\n・(看板、手紙などに)と書いてある,
-    "eg": "\nI read it.\nDid you read last night?."
+    "Japanese": "\n・読む、読書する\n・読み取る、理解する、見抜く\n・(看板、手紙などに)と書いてある",
+    "eg": "\nI read it.\nDid you read English books last night?"
   },
   {
     "word": "study",
