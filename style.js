@@ -1,4 +1,4 @@
-(function () {
+function () {
   const array = document.querySelector('.array');
   const baseData = Array.isArray(window.wordData) ? window.wordData : [];
   const synth = window.speechSynthesis;
