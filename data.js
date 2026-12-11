@@ -86,21 +86,5 @@ window.wordData = [
     "conjugation": "\n過去形:got\n三単現のs:gets\n現在分詞:getting\n過去分詞:got",
     "Japanese": "\n・得る、入手する\n・(病気などに)かかる、患う\n・(人を)迎えに行く、連れてくる\n・(人を)理解する、納得する\n・(人を)説得する、納得させる",
     "eg": "\nI get a letter from my friend.\nShe got a gift."
-  },
-  {
-    "word": "apple",
-    "PoS": "名詞",
-    "pronunciation": "æp.əl",
-    "conjugation": "\n複数形:apples",
-    "Japanese": "\n・りんご",
-    "eg": "\nWe eat some apples.\nI ate fish last night."
-  },
-  {
-    "word": "book",
-    "PoS": "名詞",
-    "pronunciation": "bʊk",
-    "conjugation": "\n複数形:books",
-    "Japanese": "\n・本\n・帳簿、会計簿\n・綴じ込み、束、綴り\n・脚本、台本",
-    "eg": "\nI'm reading a book now.\nHow many books do you have?"
   }
 ];
