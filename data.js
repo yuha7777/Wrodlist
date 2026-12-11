@@ -56,6 +56,14 @@ window.wordData = [
     "eg": "\nWe study English.\nDid you study math yesterday?"
   },
   {
+    "word": "go",
+    "PoS": "動詞",
+    "pronunciation": "ɡoʊ",
+    "conjugation": "\n過去形:went\n三単現のs:goes\n現在分詞:going\n過去分詞:gone",
+    "Japanese": "\n・行く、来る\n・進む、進行する\n・(時間などが)経つ",
+    "eg": "\nI go to school every day.\nHe's going to the store."
+  },
+  {
     "word": "apple",
     "PoS": "名詞",
     "pronunciation": "æp.əl",
